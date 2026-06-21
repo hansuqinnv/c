@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "c:/Users/hb/Documents/yhb/works/vscodework/c/libRich",
+                "c:/Users/hb/.vscode/extensions/richintelligent.richextension-1.2.3/include/C51",
+                "c:/Users/hb/.vscode/extensions/richintelligent.richextension-1.2.3/include/C51/Atmel"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "cStandard": "c89",
+            "forcedInclude": [
+                "c:/Users/hb/Documents/yhb/works/vscodework/c/libRich/libRichForced.h"
+            ]
+        }
+    ],
+    "version": 4
+}
